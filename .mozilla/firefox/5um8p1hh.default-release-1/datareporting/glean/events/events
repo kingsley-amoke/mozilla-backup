@@ -1,0 +1,10 @@
+{"timestamp":7941931,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"glean_timestamp":"1777207326543","can_load":"true","path_key":"clean","loadfail_reason":"N/A"}}
+{"timestamp":7941931,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"can_load":"true","loadfail_reason":"N/A","glean_timestamp":"1777207326544","path_key":"clean"}}
+{"timestamp":7941932,"category":"session_restore","name":"shutdown_success_session_startup","extra":{"glean_timestamp":"1777207326544","shutdown_reason":"N/A","shutdown_ok":"false"}}
+{"timestamp":7942601,"category":"webcompatreporting","name":"reason_dropdown","extra":{"glean_timestamp":"1777207327213","setting":"required"}}
+{"timestamp":7942809,"category":"jsonfile","name":"load_autofillprofiles","extra":{"glean_timestamp":"1777207327421","value":""}}
+{"timestamp":7942934,"category":"doh","name":"state_rollback","extra":{"glean_timestamp":"1777207327546","value":"null"}}
+{"timestamp":7943405,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1777207328018"}}
+{"timestamp":7943579,"category":"jsonfile","name":"load_logins","extra":{"value":"","glean_timestamp":"1777207328191"}}
+{"timestamp":7943581,"category":"upgrade_dialog","name":"trigger_reason","extra":{"glean_timestamp":"1777207328194","value":"not-major"}}
+{"timestamp":7976435,"category":"doh","name":"state_shutdown","extra":{"value":"null","glean_timestamp":"1777207361048"}}
